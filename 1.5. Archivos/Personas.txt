@@ -1,0 +1,7 @@
+personas 1n"Alex Lumbi | 0202662011 | 20 | lumbibryan64@gmail.com | Via Paccha
+personas 1n"Juan Perez | 0102030405 | 22 | juan@mail.com | Centro
+personas 1n"Diego Mora | 0912345678 | 19 | diego@mail.com | El Vergel
+personas 1n"David Cruz | 1104567890 | 21 | david@mail.com | Totoracocha
+personas 1n"Paul Ortiz | 0301234567 | 23 | paul@mail.com | Ricaurte
+Línea agregada después
+

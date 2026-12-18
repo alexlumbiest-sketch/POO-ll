@@ -1,0 +1,5 @@
+Nombre: Alex Lumbi
+Cedula: 0202662011
+Edad: 20
+Correo: lumbibryan64@gmail.com
+Direccion: Via Paccha
